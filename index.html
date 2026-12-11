@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nina Fine Art</title>
+<meta name="description" content="Original paintings by Nina: bright color and playful marks. Three one-of-a-kind canvases with free U.S. shipping.">
+<meta property="og:title" content="Nina Fine Art">
+<meta property="og:description" content="Original paintings by Nina, full of bright color and playful marks.">
+<meta property="og:image" content="https://ninafineart.com/og.jpg">
+<meta property="og:url" content="https://ninafineart.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/parisienne.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="claude:search" content="A one-page online gallery and shop for three original children's paintings by Nina. Visitors enter a spotlit cream gallery, step through the paintings with arrows or swipes, and add originals to a cart drawer. It looks like a small boutique art gallery website with a featured tilted canvas, a lit gallery wall and a collection grid.">
+<style>
+@font-face{font-family:"Parisienne";src:url(fonts/parisienne.woff2) format("woff2");font-display:swap}
+:root{color-scheme:light;--bg:#FBF9F4;--panel:#FFFEFA;--ink:#24221F;--line:#E7E1D6;--mute:#6f6a62;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--w:min(90%,1320px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;font-size:14px;text-decoration:none;font-family:var(--sans)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.ghost{background:transparent;color:var(--ink)}
+.wrap{width:var(--w);margin-inline:auto}
+.tab{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;height:82px;background:rgb(251 249 244/.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{height:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
+.mark{font-family:"Parisienne",var(--serif);font-size:34px;line-height:1;text-decoration:none;justify-self:start;white-space:nowrap}
+@media(max-width:400px){.mark{font-size:29px}}
+.mid{font-size:14px;text-decoration:none}
+.right{justify-self:end;display:flex;align-items:center;gap:10px}
+.cartbtn{background:none;border:0;min-height:44px;padding:0 10px;font-size:14px}
+.cartbtn span{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:4px;border-radius:999px;background:var(--line);font-size:12px}
+.right .btn{min-height:40px;padding:0 18px}
+@media(max-width:760px){#gallery{height:calc(100svh - 68px)}header{height:68px}html{scroll-padding-top:68px}.mid{display:none}header .wrap{grid-template-columns:1fr auto}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top">Nina Fine Art</a>
+    <a class="mid" href="#collection">The collection</a>
+    <div class="right">
+      <button class="cartbtn" id="cartOpen" type="button" aria-haspopup="dialog">Cart<span id="count" class="tab" aria-label="items in cart">0</span></button>
+      <a class="btn galLink" href="#gallery">Gallery</a>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{padding-block:28px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:28px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(28px,5vw,72px)}
+.eyebrow{font-size:13px;letter-spacing:.08em;color:var(--mute);margin:0 0 18px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,6.5vw,100px);line-height:.98;letter-spacing:-.055em;margin:0 0 24px}
+h1 span{display:block}
+.lede{max-width:34ch;margin:0 0 30px}
+.feat{justify-self:center;width:auto;max-width:100%;position:relative;background:none;border:0;padding:0;transform:rotate(-4deg);transition:transform .6s ease}
+.feat:hover,.feat:focus-visible{transform:rotate(-3deg) scale(1.035)}
+.feat img{width:auto;max-width:100%;max-height:min(62svh,560px);filter:drop-shadow(2px 5px 4px rgb(66 48 30/26%)) drop-shadow(10px 18px 16px rgb(66 48 30/34%))}
+.pill{position:absolute;right:6%;bottom:5%;background:rgb(255 254 250/.92);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-family:var(--serif);font-size:14px}
+@media(max-width:760px){.panel{grid-template-columns:1fr}h1{font-size:clamp(40px,10vw,80px)}.feat{margin-top:8px}.feat img{max-height:min(52svh,460px)}}
+</style>
+<main id="top">
+<section class="hero wrap">
+  <div class="panel">
+    <div>
+      <p class="eyebrow">ORIGINAL PAINTINGS BY NINA</p>
+      <h1><span>A little more</span><span>color.</span></h1>
+      <p class="lede">A collection of original paintings, full of bright color and playful marks.</p>
+      <a class="btn galLink" href="#gallery">Enter the gallery</a>
+    </div>
+    <button class="feat" type="button" data-open="rainbow" aria-label="Open Rainbow Constellation in the gallery">
+      <img src="art/rainbow.webp" alt="Black stars scattered across bands of red, orange, green, blue and violet" width="1138" height="1400">
+      <span class="pill">Rainbow Constellation</span>
+    </button>
+  </div>
+</section>
+
+<style>
+#gallery{position:relative;height:calc(100svh - 82px);min-height:460px;background:#EEE7D9;overflow:hidden;opacity:1}
+.js #gallery{opacity:0}
+.js #gallery.on{opacity:1;transition:opacity 1.8s ease-out}
+.light{position:absolute;inset:0;background:radial-gradient(ellipse 34% 56% at 50% 33%,#fff 22%,#fffdf4 55%,transparent 100%),radial-gradient(ellipse 64% 92% at 50% 38%,#fff7df 27%,#eee1c9 66%,#ded1bb 100%)}
+.js .light{opacity:.15}
+.js #gallery.on .light{opacity:1;transition:opacity 2s ease-out}
+.g{position:relative;height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:clamp(10px,2vh,22px);padding-block:clamp(16px,3vh,32px)}
+.gtop,.gbot{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.gtop h2{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3vw,34px);margin:0;letter-spacing:-.03em}
+.gtop a{font-size:14px}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr);height:100%;align-items:center;gap:clamp(8px,2vw,28px);min-height:0}
+.arrow{width:48px;height:48px;border-radius:50%;border:1px solid #cfc4b1;background:rgb(255 254 250/.75);display:grid;place-items:center;font-size:20px}
+.arrow:hover{background:#fff}
+.stage{height:100%;min-height:0;position:relative}
+.stage .art{position:absolute;inset:0;opacity:0;transition:opacity .85s ease-in-out;pointer-events:none}
+.stage .art.cur{opacity:1;pointer-events:auto}
+.stage img{position:absolute;inset:0;margin:auto;width:99%;height:98%;object-fit:contain;filter:drop-shadow(2px 5px 4px rgb(66 48 30/26%)) drop-shadow(10px 18px 16px rgb(66 48 30/34%))}
+.gbot{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.pos{font-size:14px;color:var(--mute)}
+.cap{text-align:center}
+.cap b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(18px,2vw,22px)}
+.cap span{font-size:14px;color:var(--mute)}
+.gbot .btn{justify-self:end}
+@media(max-width:510px){.row{gap:6px}.arrow{width:44px;height:44px}.g{gap:8px}.gbot{grid-template-columns:auto 1fr;row-gap:10px}.cap{grid-column:1/-1;grid-row:1}.pos{grid-row:2}.gbot .btn{grid-row:2;padding:0 16px}}
+</style>
+<section id="gallery" tabindex="-1" aria-label="Gallery">
+  <div class="light" aria-hidden="true"></div>
+  <div class="g wrap">
+    <div class="gtop"><h2>Gallery</h2><a href="#collection">Shop the collection</a></div>
+    <div class="row">
+      <button class="arrow" id="prev" type="button" aria-label="Previous painting">&#8592;</button>
+      <div class="stage" id="stage"></div>
+      <button class="arrow" id="next" type="button" aria-label="Next painting">&#8594;</button>
+    </div>
+    <div class="gbot">
+      <div class="pos tab" id="pos"></div>
+      <div class="cap" id="cap" aria-live="polite"></div>
+      <button class="btn" id="gAdd" type="button">Add to cart</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.col{padding-block:clamp(56px,8vw,110px)}
+.col h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,52px);letter-spacing:-.04em;margin:0}
+.col .sub{color:var(--mute);margin:6px 0 32px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,32px)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(16px,2vw,26px);display:grid;gap:14px;align-content:start}
+.card .pic{background:#F3EEE4;border:0;border-radius:14px;aspect-ratio:4/5;display:grid;place-items:center;padding:8%;overflow:hidden}
+.card .pic img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain;filter:drop-shadow(2px 5px 4px rgb(66 48 30/22%)) drop-shadow(6px 12px 10px rgb(66 48 30/24%));transition:transform .4s ease}
+.card .pic:hover img{transform:scale(1.03)}
+.card h3{font-family:var(--serif);font-weight:400;font-size:21px;margin:0}
+.card p{margin:-10px 0 0;color:var(--mute);font-size:14px}
+.card .btn{width:100%}
+@media(max-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:510px){.cards{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding-block:36px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+footer small{color:var(--mute)}
+.fl{display:grid;gap:4px;text-align:right;font-size:14px}.fl p{margin:0}
+@media(max-width:600px){.fl{text-align:left}}
+</style>
+<section class="col wrap" id="collection">
+  <h2>The collection</h2>
+  <p class="sub">3 original paintings.</p>
+  <div class="cards" id="cards"></div>
+</section>
+</main>
+<footer><div class="wrap"><a class="mark" href="#top">Nina Fine Art</a><div class="fl"><p>Questions? Email <a href="mailto:hello@morningdewsystems.com">hello@morningdewsystems.com</a></p><p><a href="shipping-returns.html">Shipping &amp; returns</a> · <a href="privacy.html">Privacy</a> · Free U.S. shipping</p><small>Original paintings by Nina. Sold by Morning Dew Systems.</small></div></div></footer>
+
+<style>
+.scrim{position:fixed;inset:0;background:rgb(36 34 31/.35);z-index:40;opacity:0;pointer-events:none;transition:opacity .32s}
+.scrim.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--panel);z-index:41;transform:translateX(100%);transition:transform .32s ease;display:grid;grid-template-rows:auto minmax(0,1fr) auto;border-left:1px solid var(--line);visibility:hidden}
+.drawer.open{transform:none;visibility:visible}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
+.dh h2{font-family:var(--serif);font-weight:400;font-size:26px;margin:0}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;font-size:20px}
+.items{overflow:auto;padding:8px 24px;margin:0;list-style:none}
+.items li{display:grid;grid-template-columns:64px 1fr auto;gap:8px 14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.items .pay{grid-column:2/-1;min-height:40px;font-size:14px;justify-self:start}
+.items img{width:64px;height:76px;object-fit:contain}
+.items b{display:block;font-family:var(--serif);font-weight:400;font-size:17px}
+.items span{font-size:14px;color:var(--mute)}
+.rm{background:none;border:0;text-decoration:underline;font-size:14px;min-height:44px}
+.empty{color:var(--mute);padding:24px 0}
+.df{padding:20px 24px;border-top:1px solid var(--line)}
+.sum{display:flex;justify-content:space-between;font-size:18px;margin-bottom:6px}
+.df p{margin:0;color:var(--mute);font-size:14px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:50;max-width:90%}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+body.lock{overflow:hidden}
+</style>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+  <div class="dh"><h2 id="dTitle">Your cart</h2><button class="x" id="close" type="button" aria-label="Close cart">&#215;</button></div>
+  <ul class="items" id="items"></ul>
+  <div class="df" id="df"><div class="sum"><span>Subtotal</span><span class="tab" id="sub"></span></div><p id="note"></p></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+document.documentElement.classList.add('js');
+const ART=[
+ {id:'rainbow',title:'Rainbow Constellation',price:100,buy:'https://buy.stripe.com/28EfZh77f0X1ctmeRggfu00',sold:false,alt:'Black stars scattered across bands of red, orange, green, blue and violet'},
+ {id:'sun',title:'Under the Orange Sun',price:1000,buy:'https://buy.stripe.com/7sYbJ1crz0X18d6dNcgfu01',sold:false,alt:'An orange sun over red and green forms with broad blue brushstrokes'},
+ {id:'wild',title:'Wild Strokes',price:122,buy:'https://buy.stripe.com/14A28rfDL35950U38ygfu02',sold:false,alt:'Loose colorful brushstrokes, red dots and a purple star on white canvas'}
+];
+const $=s=>document.querySelector(s);
+const fmt=n=>'$'+n.toLocaleString('en-US');
+const byId=id=>ART.find(a=>a.id===id);
+const KEY='studio-nina-cart-v1';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur=0;
+
+let cart=[];
+try{const s=JSON.parse(localStorage.getItem(KEY)||'[]');if(Array.isArray(s))cart=[...new Set(s.filter(id=>byId(id)))]}catch(e){cart=[]}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}};
+
+$('#stage').innerHTML=ART.map((a,i)=>`<div class="art" data-i="${i}"><img src="art/${a.id}.webp" alt="${a.alt}"></div>`).join('');
+$('#cards').innerHTML=ART.map(a=>`<article class="card">
+<button class="pic" type="button" data-open="${a.id}" aria-label="Open ${a.title} in the gallery"><img src="art/${a.id}.webp" alt="${a.alt}" loading="lazy"></button>
+<h3>${a.title}</h3><p class="tab">${fmt(a.price)}</p>
+<button class="btn add" type="button" data-id="${a.id}">Add to cart</button></article>`).join('');
+
+const arts=[...document.querySelectorAll('.stage .art')];
+function show(i){
+  cur=(i+ART.length)%ART.length;
+  arts.forEach((el,j)=>{const on=j===cur;el.classList.toggle('cur',on);el.setAttribute('aria-hidden',on?'false':'true')});
+  const a=ART[cur];
+  $('#pos').textContent=`${cur+1} / ${ART.length}`;
+  $('#cap').innerHTML=`<b>${a.title}</b><span class="tab">${fmt(a.price)}</span>`;
+  syncButtons();
+}
+function syncButtons(){
+  const g=$('#gAdd'),inG=cart.includes(ART[cur].id);
+  g.textContent=inG?'View cart':'Add to cart';
+  document.querySelectorAll('.add').forEach(b=>{const x=byId(b.dataset.id);b.disabled=x.sold;b.textContent=x.sold?'Sold':cart.includes(b.dataset.id)?'View cart':'Add to cart'});
+  g.disabled=ART[cur].sold;if(ART[cur].sold)g.textContent='Sold';
+  $('#count').textContent=cart.length;
+}
+function add(id){if(!cart.includes(id)){cart.push(id);save();render()}}
+function render(){
+  const list=cart.map(byId);
+  $('#items').innerHTML=list.length?list.map(a=>`<li><img src="art/${a.id}.webp" alt=""><div><b>${a.title}</b><span class="tab">${fmt(a.price)}</span></div><button class="rm" type="button" data-rm="${a.id}" aria-label="Remove ${a.title}">Remove</button>${a.sold?'<span class="pay">Sold</span>':`<a class="btn pay" href="${a.buy}" target="_blank" rel="noopener">Check out ${fmt(a.price)}</a>`}</li>`).join(''):'<li class="empty" style="display:block;border:0">Your cart is empty.</li>';
+  $('#df').hidden=!list.length;
+  $('#sub').textContent=fmt(list.reduce((s,a)=>s+a.price,0));
+  $('#note').textContent=list.length>1?'Each original checks out on its own through Stripe’s secure checkout. Shipping details are entered there.':'You’ll finish on Stripe’s secure checkout, where you’ll enter payment and shipping details. Free U.S. shipping.';
+  syncButtons();
+}
+
+let lastFocus=null;
+function openCart(){lastFocus=document.activeElement;render();$('#drawer').classList.add('open');$('#scrim').classList.add('open');document.body.classList.add('lock');setTimeout(()=>$('#close').focus(),30)}
+function closeCart(){$('#drawer').classList.remove('open');$('#scrim').classList.remove('open');document.body.classList.remove('lock');if(lastFocus)lastFocus.focus()}
+$('#cartOpen').addEventListener('click',openCart);
+$('#close').addEventListener('click',closeCart);
+$('#scrim').addEventListener('click',closeCart);
+document.addEventListener('keydown',e=>{
+  const d=$('#drawer');
+  if(!d.classList.contains('open'))return;
+  if(e.key==='Escape'){closeCart();return}
+  if(e.key==='Tab'){const f=[...d.querySelectorAll('button')];const first=f[0],last=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}
+});
+$('#items').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(!b)return;cart=cart.filter(x=>x!==b.dataset.rm);save();render();$('#close').focus()});
+
+$('#gAdd').addEventListener('click',()=>{const id=ART[cur].id;if(!cart.includes(id))add(id);openCart()});
+let tt;
+$('#cards').addEventListener('click',e=>{
+  const b=e.target.closest('.add');if(!b)return;const id=b.dataset.id;
+  if(cart.includes(id)){openCart();return}
+  add(id);const t=$('#toast');t.textContent=`${byId(id).title} added to your cart.`;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2500);
+});
+
+const gal=$('#gallery');
+function goGallery(e){if(e)e.preventDefault();gal.scrollIntoView({behavior:reduce?'auto':'smooth'});try{history.replaceState(null,'','#gallery')}catch(_){};gal.focus({preventScroll:true})}
+document.querySelectorAll('.galLink').forEach(a=>a.addEventListener('click',goGallery));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b)return;show(ART.findIndex(a=>a.id===b.dataset.open));goGallery()});
+
+$('#prev').addEventListener('click',()=>show(cur-1));
+$('#next').addEventListener('click',()=>show(cur+1));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();show(cur-1)}else if(e.key==='ArrowRight'){e.preventDefault();show(cur+1)}});
+let sx=null,sy=0;
+$('#stage').addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+$('#stage').addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))show(cur+(dx<0?1:-1));sx=null});
+
+if(reduce||!('IntersectionObserver' in window)){gal.classList.add('on');document.documentElement.classList.remove('js')}
+else{
+  const th=[];for(let i=0;i<=100;i+=2)th.push(i/100);[.16,.25].forEach(v=>th.push(v));
+  const io=new IntersectionObserver(es=>{for(const en of es){const r=en.intersectionRatio;if(r>=.25)gal.classList.add('on');else if(r<=.16)gal.classList.remove('on')}},{threshold:th.sort()});
+  io.observe(gal);
+}
+if(reduce)arts.forEach(a=>a.style.transition='none');
+
+show(0);render();
+if(location.hash==='#gallery')setTimeout(()=>gal.scrollIntoView(),60);
+}
+</script>
+</body>
+</html>
