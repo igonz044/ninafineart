@@ -36,7 +36,7 @@ a{color:inherit}
 header{position:sticky;top:0;z-index:20;height:82px;background:rgb(251 249 244/.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header .wrap{height:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
 .mark{font-family:"Parisienne",var(--serif);font-size:34px;line-height:1;text-decoration:none;justify-self:start;white-space:nowrap}
-@media(max-width:400px){.mark{font-size:29px}}
+@media(max-width:760px){header .mark{font-size:clamp(22px,6.6vw,30px)}header .right{gap:4px}header .cartbtn{padding:0 6px}header .right .btn{min-height:38px;padding:0 14px;font-size:13px}}
 .mid{font-size:14px;text-decoration:none}
 .right{justify-self:end;display:flex;align-items:center;gap:10px}
 .cartbtn{background:none;border:0;min-height:44px;padding:0 10px;font-size:14px}
